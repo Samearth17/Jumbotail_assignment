@@ -81,7 +81,7 @@ The shipping charge is calculated using the following rules:
 
 1.  **Clone the repository**:
     ```bash
-    git clone https://github.com/Samearth17/Jumbotail_assignment.git
+    git clone https://github.com/Samearth17/Shipping-and-Logistics-Backend-Service.git
     cd shipping
     ```
 
